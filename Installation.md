@@ -2,7 +2,7 @@
 
 ---
 
-## 💻 Cloning the repo
+# 💻 Cloning the repo
 
 The repository is public, so you can clone it anytime using the following command :
 ```sh
